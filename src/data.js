@@ -83,7 +83,7 @@ export const projects = [
   },
   {
     title: "MediaStream – MERN Video Streaming Application",
-    image: "stream.jpg",
+    image: "stream-bear.jpg",
     points: ["Sign-up and sign-in with JSON Web Tokens and owner-only edit and delete", "Video upload and storage in MongoDB with GridFS", "Seekable playback using HTTP range requests, with view counts and related videos", "Based on the open-source MERN Mediastream app by Shama Hoque (MIT License)"],
     category: "Full Stack Development",
     description: "A learning project for uploading, streaming and managing videos, built on the MERN stack.",
