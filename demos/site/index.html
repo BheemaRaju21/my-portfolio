@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Bheema Raju - B.Tech CSE student, SQL and AI/ML enthusiast." />
+  <title>Bheema Raju | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Bheema<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">&#9790;</button>
+  </header>
+
+  <!-- ===== HOME / HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hello">Hello, I'm</p>
+      <h1>Bheema Raju</h1>
+      <h2>I am a <span id="typing"></span><span class="cursor">|</span></h2>
+      <p class="hero-text">
+        B.Tech Computer Science student passionate about databases, SQL and
+        Artificial Intelligence. I build practical projects and love turning data into useful software.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="about-grid">
+      <div class="avatar" aria-hidden="true">BR</div>
+      <div class="about-text">
+        <p>
+          I'm a Computer Science and Engineering student at Marwadi University, Rajkot,
+          graduating in 2027. I'm based in Hyderabad, Telangana, and I'm looking for
+          entry-level roles such as SQL Developer or Associate Software Engineer.
+        </p>
+        <p>
+          I enjoy working with relational databases, writing clean SQL, and exploring machine
+          learning with Python. I learn by building, and I'm always keen to pick up new tools.
+        </p>
+        <ul class="about-facts">
+          <li><strong>Location:</strong> Hyderabad, Telangana</li>
+          <li><strong>Degree:</strong> B.Tech CSE (2027)</li>
+          <li><strong>Interests:</strong> Databases, ML, Web</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section alt" id="skills">
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill">
+        <div class="skill-head"><span>Oracle SQL</span><span>85%</span></div>
+        <div class="bar"><div class="fill" data-width="85"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-head"><span>DBMS</span><span>80%</span></div>
+        <div class="bar"><div class="fill" data-width="80"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-head"><span>Python</span><span>70%</span></div>
+        <div class="bar"><div class="fill" data-width="70"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-head"><span>Pandas / NumPy / Matplotlib</span><span>70%</span></div>
+        <div class="bar"><div class="fill" data-width="70"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-head"><span>Machine Learning</span><span>65%</span></div>
+        <div class="bar"><div class="fill" data-width="65"></div></div>
+      </div>
+      <div class="skill">
+        <div class="skill-head"><span>HTML / CSS / JavaScript</span><span>65%</span></div>
+        <div class="bar"><div class="fill" data-width="65"></div></div>
+      </div>
+    </div>
+    <div class="tags">
+      <span>MySQL</span><span>Oracle SQL</span><span>Python</span><span>scikit-learn</span>
+      <span>Streamlit</span><span>Git &amp; GitHub</span><span>Kaggle</span>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section" id="education">
+    <h2 class="section-title">My <span>Education</span></h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>B.Tech in Computer Science and Engineering</h3>
+        <p class="muted">Marwadi University, Rajkot &bull; Expected May 2027</p>
+        <p>Core subjects: DBMS, Data Structures, Algorithms, Operating Systems, Machine Learning.</p>
+      </div>
+      <!-- Add your 12th / 10th details by copying the block above -->
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section alt" id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Banking Transaction Management System</h3>
+        <p>Database-driven system to manage customers, accounts and transactions with proper relational design and SQL queries.</p>
+        <div class="tags small"><span>MySQL</span><span>SQL</span></div>
+        <a href="https://github.com/BheemaRaju21" target="_blank" rel="noopener" class="link">View on GitHub &rarr;</a>
+      </article>
+      <article class="card">
+        <h3>Anemia Detection with Machine Learning</h3>
+        <p>Random Forest model trained on a Kaggle anemia dataset to predict anemia, with a simple Streamlit web interface.</p>
+        <div class="tags small"><span>Python</span><span>scikit-learn</span><span>Streamlit</span></div>
+        <a href="https://github.com/BheemaRaju21" target="_blank" rel="noopener" class="link">View on GitHub &rarr;</a>
+      </article>
+      <article class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>This responsive website showcasing my details, skills, education, projects and contact information.</p>
+        <div class="tags small"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <a href="https://github.com/BheemaRaju21" target="_blank" rel="noopener" class="link">View on GitHub &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <h2 class="section-title">Contact <span>Me</span></h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Have an opportunity or a question? Send me a message.</p>
+        <p><strong>Location:</strong> Hyderabad, Telangana</p>
+        <p class="social">
+          <a href="https://github.com/BheemaRaju21" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/in/bonalabheema-raju" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <input type="text" id="name" placeholder="Your name" required />
+        <input type="email" id="email" placeholder="Your email" required />
+        <textarea id="message" rows="5" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Bheema Raju. All rights reserved.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
