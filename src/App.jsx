@@ -84,6 +84,7 @@ function ContactSection() {
     [MapPin, 'Location', profile.location],
     profile.linkedin && [Linkedin, 'LinkedIn', 'Bheema Raju', profile.linkedin],
     [Github, 'GitHub', 'BheemaRaju21', profile.github],
+    [Globe, 'Portfolio', 'My Portfolio', 'https://bheemaraju21.github.io/my-portfolio/'],
   ].filter(Boolean);
   return <section className="section-wrap section" id="contact">
     <div className="contact-head reveal"><h2>Contact Me</h2><p>Get in touch</p></div>
