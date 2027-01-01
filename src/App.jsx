@@ -14,7 +14,7 @@ const projectFilters = {
   All: () => true,
   'Machine Learning': p => p.category.includes('Machine Learning'),
   Data: p => /Data/.test(p.category),
-  Web: p => p.category === 'Frontend Development',
+  Web: p => ['Frontend Development', 'Full Stack Development'].includes(p.category),
   Python: p => p.tags.includes('Python'),
 };
 const issuers = ['All', ...new Set(certifications.map(c => c.issuer))];
